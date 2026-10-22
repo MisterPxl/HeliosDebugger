@@ -5,6 +5,8 @@
     "Astra.Helios.Runtime",
     "Astra.Helios.Editor",
     "Astra.Helios.Annotations",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
     "UnityEngine.TestRunner",
     "UnityEditor.TestRunner"
   ],
