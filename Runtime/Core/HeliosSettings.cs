@@ -30,7 +30,6 @@ namespace Astra.Helios
     }
 
     [UnityEngine.Scripting.APIUpdating.MovedFrom(false, "HeliosDebugger", "HeliosDebugger.Runtime")]
-    [CreateAssetMenu(fileName = "HeliosDebuggerSettings", menuName = "Astra/Helios/Settings")]
     public sealed class HeliosDebuggerSettings : ScriptableObject
     {
         [Header("Availability")]

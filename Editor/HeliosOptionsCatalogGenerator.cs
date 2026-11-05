@@ -18,7 +18,7 @@ namespace Astra.Helios.Editor
         private const string LinkPath = DirectoryPath + "/link.xml";
         private const string LegacyLinkPath = DirectoryPath + "/HeliosGeneratedOptions.link.xml";
 
-        [MenuItem("Tools/Astra/Helios/Regenerate Options Catalog")]
+        [MenuItem("Tools/Astra/Helios/Regenerate Options Catalog", priority = 223)]
         public static void Generate()
         {
             IReadOnlyList<Type> types = CollectTypes();

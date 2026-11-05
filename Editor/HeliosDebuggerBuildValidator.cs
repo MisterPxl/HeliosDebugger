@@ -68,7 +68,7 @@ namespace Astra.Helios.Editor
     [UnityEngine.Scripting.APIUpdating.MovedFrom(false, "HeliosDebugger.Editor", "HeliosDebugger.Editor")]
     public static class HeliosDebuggerEditorMenu
     {
-        [MenuItem("Tools/Astra/Helios/Create Settings Asset")]
+        [MenuItem("Tools/Astra/Helios/Create Settings Asset", priority = 221)]
         public static void CreateSettingsAsset()
         {
             const string resourcesPath = "Assets/Resources";
@@ -90,7 +90,7 @@ namespace Astra.Helios.Editor
             Selection.activeObject = settings;
         }
 
-        [MenuItem("Tools/Astra/Helios/Validate Setup")]
+        [MenuItem("Tools/Astra/Helios/Validate Setup", priority = 224)]
         public static void ValidateSetup()
         {
             if (!HeliosTextMeshProResources.HasEssentialResources)
@@ -103,23 +103,6 @@ namespace Astra.Helios.Editor
             UnityEngine.Debug.Log(
                 $"HeliosDebugger setup valid. AutoBootstrap={settings.AutoBootstrap}, " +
                 $"DevelopmentOnly={settings.DevelopmentBuildOnly}, LogCapacity={settings.LogCapacity}.");
-        }
-
-        [MenuItem("Tools/Astra/Helios/Create Theme Asset")]
-        public static void CreateThemeAsset()
-        {
-            const string assetPath = "Assets/HeliosDebuggerTheme.asset";
-            HeliosThemeProfile existing = AssetDatabase.LoadAssetAtPath<HeliosThemeProfile>(assetPath);
-            if (existing != null)
-            {
-                Selection.activeObject = existing;
-                return;
-            }
-
-            HeliosThemeProfile theme = ScriptableObject.CreateInstance<HeliosThemeProfile>();
-            AssetDatabase.CreateAsset(theme, assetPath);
-            AssetDatabase.SaveAssets();
-            Selection.activeObject = theme;
         }
     }
 }

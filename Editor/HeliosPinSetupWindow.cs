@@ -10,7 +10,7 @@ namespace Astra.Helios.Editor
         [System.NonSerialized] private string _confirmation = string.Empty;
         [System.NonSerialized] private string _status = string.Empty;
 
-        [MenuItem("Tools/Astra/Helios/Configure Access PIN")]
+        [MenuItem("Tools/Astra/Helios/Configure Access PIN...", priority = 220)]
         public static void ShowWindow()
         {
             HeliosPinSetupWindow window = GetWindow<HeliosPinSetupWindow>("Astra Helios — PIN");
