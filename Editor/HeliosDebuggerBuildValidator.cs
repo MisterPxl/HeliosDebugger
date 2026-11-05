@@ -68,7 +68,7 @@ namespace Astra.Helios.Editor
     [UnityEngine.Scripting.APIUpdating.MovedFrom(false, "HeliosDebugger.Editor", "HeliosDebugger.Editor")]
     public static class HeliosDebuggerEditorMenu
     {
-        [MenuItem("Tools/Astra/Helios/Create Settings Asset", priority = 221)]
+        [MenuItem("Tools/Astra/Helios/Create Settings Asset", priority = 231)]
         public static void CreateSettingsAsset()
         {
             const string resourcesPath = "Assets/Resources";
@@ -90,7 +90,7 @@ namespace Astra.Helios.Editor
             Selection.activeObject = settings;
         }
 
-        [MenuItem("Tools/Astra/Helios/Validate Setup", priority = 224)]
+        [MenuItem("Tools/Astra/Helios/Validate Setup", priority = 233)]
         public static void ValidateSetup()
         {
             if (!HeliosTextMeshProResources.HasEssentialResources)
